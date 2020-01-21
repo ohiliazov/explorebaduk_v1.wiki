@@ -8,3 +8,8 @@
 ### Message exchange
 * [Authentication](Authentication)
 * [Challenge](Challenge)
+
+### TODO
+* Direct game request
+* Auto-matching system
+* Score counting system for each ruleset
