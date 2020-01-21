@@ -31,7 +31,9 @@ challenge new <game_info> <board_size> <flags> <time_settings> <name>
 * bonus - time to add after each move, in seconds (for Fischer)
 * delay - time to wait before making move (anti-lag feature)
 
-### Examples
+# Example
+Let's say I want to create ranked game with Japanese rules and time settings of 1 hour + 5 minutes per 20 stones.
+
 * game_type = 0 (Ranked Game)
 * name = My First Challenge
 * rules = 1 (Japanese Rules)
