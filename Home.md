@@ -2,4 +2,5 @@
 
 ## Documentation
 
-[Authentication messages](Authentication)
+### Message exchange
+1. [Authentication messages](Authentication)
