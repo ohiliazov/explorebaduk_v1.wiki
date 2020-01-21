@@ -2,4 +2,4 @@
 
 ## Documentation
 
-[Authentication](Authentication messages)
+[Authentication messages](Authentication)
