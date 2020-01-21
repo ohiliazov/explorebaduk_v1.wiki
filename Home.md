@@ -2,5 +2,8 @@
 
 ## Documentation
 
+### General
+[Constant values](Constant-values)
+
 ### Message exchange
-1. [Authentication](Authentication)
+[Authentication](Authentication)
