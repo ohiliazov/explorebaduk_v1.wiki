@@ -1,7 +1,7 @@
 <ul>
   <li>Home
     <ul>
-      <li>[Constant values](Constant-values)</li>
+      [Constant values](Constant-values)
       <li>Authentication</li>
       <li>Challenge</li>
     </ul>
