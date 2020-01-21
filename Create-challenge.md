@@ -32,7 +32,7 @@ challenge new <game_info> <board_size> <flags> <time_settings> <name>
 * delay - time to wait before making move (anti-lag feature)
 
 # Example
-Let's say I want to create ranked game with Japanese rules and time settings of 1 hour + 5 minutes per 20 stones.
+Let's say I want to create ranked game with Japanese rules and time settings of 1 hour + 5 minutes per 20 stones. Also I want it to be open, no undo and pause allowed.
 
 * game_type = 0 (Ranked Game)
 * name = My First Challenge
