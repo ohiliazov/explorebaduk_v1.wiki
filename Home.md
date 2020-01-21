@@ -3,4 +3,4 @@
 ## Documentation
 
 ### Message exchange
-1. [Authentication messages](Authentication)
+1. [Login and Logout](Authentication)
