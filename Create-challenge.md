@@ -32,8 +32,8 @@ challenge new <game_info> <board_size> <flags> <time_settings> <name>
 * delay - time to wait before making move (anti-lag feature)
 
 ### Examples
-
 * game_type = 0 (Ranked Game)
+* name = My First Challenge
 * rules = 1 (Japanese Rules)
 * players_num = 2 (one-vs-one game, mandatory for ranked games)
 * board_size = 19:19
@@ -49,5 +49,5 @@ challenge new <game_info> <board_size> <flags> <time_settings> <name>
 * delay = 2 ("wait" two second before start timer)
 
 ```
-challenge new GT0RL1PL2 19:19 F001 T3M3600O300P1S20B0D2
+challenge new GT0RL1PL2 19:19 F001 T3M3600O300P1S20B0D2 My First Challenge
 ```
