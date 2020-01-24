@@ -39,7 +39,8 @@ ERROR auth logout: not logged in
 # Auth message flow example explained
 
 ```
->>> python client.py
+>>> CONNECTION TO SERVER ESTABLISHED
+
 /* Welcome messages show who is online and open challenges */
 < sync challenges []
 < sync players ["ID[2]NM[John Doe#2]RT[324]"]
