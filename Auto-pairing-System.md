@@ -1,5 +1,5 @@
-# Auto-pairing System
-Auto-pairing system is made for a limited set of time settings.
+# Auto-match system
+Auto-match system is made for a limited set of time settings.
 For example, there are three time settings:
 * Blitz: 1 minute + 3 periods per 10 seconds
 * Fast: 10 minutes + 3 periods per 20 seconds
@@ -9,18 +9,21 @@ The handicap is computed of players rating difference.
 Also user defines the ranks allowed to join.
 
 ## Flow
-### 1. Enable auto-pairing.
+### 1. Enable auto-match.
 User chooses time settings and enables auto-pairing.
-The challenge is added to auto-pairing lobby.
+The challenge is added to lobby.
 ### 2. Starting the game.
 Once two players fall into each others rank range allowance and time settings, the game is started.
 Another option: other players can see auto-matching players and join them.
 
 ## Development
-LOBBY = dictionary ws -> AutoPairingRequest
+explorebaduk/server.py:
+* LOBBY = dictionary ws -> AutoPairingRequest
 
-handle_auto_pair(ws, data) -> function to add request to LOBBY.
+explorebaduk/handlers/auto_match.py
+handle_auto_match(ws, data) -> function to add request to LOBBY.
 
-lobby_manager() -> routine with the function that monitors LOBBY for matching pairs and starts the game.
+explorebaduk/...?
+auto_match_manager() -> routine with the function that monitors LOBBY for matching pairs and starts the game.
 
 Closed connection should remove the player from LOBBY.
