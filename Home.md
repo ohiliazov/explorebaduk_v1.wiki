@@ -8,7 +8,7 @@
 ### Message exchange
 * [Authentication](Authentication)
 * [Challenge](Challenge)
-* [Auto-match System] (Auto-match-System)
+* [Auto-match System](Auto-match-System)
 
 ### TODO
 * Game play
