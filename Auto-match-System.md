@@ -17,6 +17,8 @@ Once two players fall into each others rank range allowance and time settings, t
 Another option: other players can see auto-matching players and join them.
 
 ## Development
+Do not use database in this module.
+
 explorebaduk/models/auto_match.py
 * AutoMatchRequest -> class that holds data about auto match pairs
   * time_setting -> enum or constant integral value (0,1,2...) that describes
