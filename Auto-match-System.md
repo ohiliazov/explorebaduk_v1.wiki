@@ -32,3 +32,5 @@ explorebaduk/server.py
 * auto_match_manager() -> routine with the function that calls matchmaker() and starts the game once pair is found. Repeat once in 5 seconds (add delay to constants.py).
 
 Closed connection should remove the player from LOBBY.
+
+Starting the game is currently not implemented so just make some logs.
