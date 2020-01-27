@@ -17,13 +17,18 @@ Once two players fall into each others rank range allowance and time settings, t
 Another option: other players can see auto-matching players and join them.
 
 ## Development
+explorebaduk/models/auto_match.py
+* AutoMatchRequest -> class that holds data about auto match pairs
+  * time_setting -> enum or constant integral value (0,1,2...) that describes
+
 explorebaduk/server.py
-* LOBBY = dictionary ws -> AutoPairingRequest
+* LOBBY = dictionary ws -> AutoMatchRequest
 
 explorebaduk/handlers/auto_match.py
-* handle_auto_match(ws, data) -> function to add request to LOBBY.
+* handle_auto_match(ws, data): function to add request to LOBBY.
 
 explorebaduk/server.py
-* auto_match_manager() -> routine with the function that monitors LOBBY for matching pairs and starts the game.
+* matchmaker() -> pair of players with automatch data: matched pair of players.
+* auto_match_manager() -> routine with the function that calls matchmaker() and starts the game once pair is found. Repeat once in 5 seconds (add delay to constants.py).
 
 Closed connection should remove the player from LOBBY.
