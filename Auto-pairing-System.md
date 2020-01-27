@@ -21,9 +21,9 @@ explorebaduk/server.py:
 * LOBBY = dictionary ws -> AutoPairingRequest
 
 explorebaduk/handlers/auto_match.py
-handle_auto_match(ws, data) -> function to add request to LOBBY.
+* handle_auto_match(ws, data) -> function to add request to LOBBY.
 
 explorebaduk/...?
-auto_match_manager() -> routine with the function that monitors LOBBY for matching pairs and starts the game.
+* auto_match_manager() -> routine with the function that monitors LOBBY for matching pairs and starts the game.
 
 Closed connection should remove the player from LOBBY.
