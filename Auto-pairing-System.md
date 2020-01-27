@@ -18,6 +18,9 @@ Another option: other players can see auto-matching players and join them.
 
 ## Development
 LOBBY = dictionary ws -> AutoPairingRequest
+
+
 handle_auto_pair(ws, data) -> function to add request to LOBBY.
+
 There should be separate routine with the function that monitors LOBBY for matching pairs and starts the game.
 Closed connection should remove the player from LOBBY.
