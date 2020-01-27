@@ -18,6 +18,10 @@ Another option: other players can see auto-matching players and join them.
 
 ## Development
 Do not use database in this module.
+Create messages exchange that can have all the data needed like:
+```
+automatch enable <time_system> <lower_bound> <upper_bound>
+```
 
 explorebaduk/models/auto_match.py
 * AutoMatchRequest -> class that holds data about auto match pairs
@@ -26,10 +30,8 @@ explorebaduk/models/auto_match.py
 explorebaduk/server.py
 * LOBBY = dictionary ws -> AutoMatchRequest
 
-explorebaduk/handlers/auto_match.py
+explorebaduk/handlers/matchmaker.py
 * handle_auto_match(ws, data): function to add request to LOBBY.
-
-explorebaduk/server.py
 * matchmaker() -> pair of players with automatch data: matched pair of players.
 * auto_match_manager() -> routine with the function that calls matchmaker() and starts the game once pair is found. Repeat once in 5 seconds (add delay to constants.py).
 
