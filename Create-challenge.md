@@ -1,11 +1,11 @@
 # Create challenge
 ```
-challenge new <game_info> <board_size> <flags> <time_settings> <name>
+challenge new <game_name><game_info><flags><time_settings>
 
-   <board_size> -> <width>:<height>
-    <game_info> -> GT<game_type>RL<rules>PL<players_num>
-        <flags> -> F<undo><pause><is_open>
-<time_settings> -> T<time_system>M<main_time>O<overtime>P<periods>S<stones>B<bonus>D<delay>
+    <game_name> -> GN[<name>]
+    <game_info> -> GI[<game_type>R<rules>W<width>H<height>MIN<rank_lower>MAX<rank_upper>]
+        <flags> -> FL[<is_open><undo>pause>]
+<time_settings> -> TS[<time_system>M<main_time>O<overtime>P<periods>S<stones>B<bonus>D<delay>]
 ```
 
 ### General
@@ -15,7 +15,7 @@ challenge new <game_info> <board_size> <flags> <time_settings> <name>
 ### Game info
 * game_type - type of the game (Ranked, Free, Teaching etc.) - refer to [Constant values](Constant-values)
 * rules - rules to use (Chinese, Japanese etc.) - refer to [Constant values](Constant-values)
-* players_num - number of players to play in the game (used for simultaneous and specific game types)
+* width, height - board size
 
 ### Flags
 * undo - allow undo (1-yes, 0-no)
@@ -51,5 +51,5 @@ Let's say I want to create ranked game with Japanese rules and time settings of 
 * delay = 2 ("wait" two second before start timer)
 
 ```
-challenge new GT0RL1PL2 19:19 F001 T3M3600O300P1S20B0D2 My First Challenge
+challenge new GN[My First Challenge]GI[0RL1W19H19]FL[001]TS[3M3600O300P1S20B0D2]
 ```
