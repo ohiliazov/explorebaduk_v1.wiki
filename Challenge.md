@@ -16,3 +16,11 @@ As player:
 * Leave Challenge
 * Make change request
 * Confirm revised change request
+
+
+Message examples:
+```
+challenge new GN[my game]GI[0R0W19H19]FL[000]TS[0M3600O0P0S0B0D0]
+challenge join 1 FL[000]TS[0M3600O0P0S0B0D0]
+```
+
